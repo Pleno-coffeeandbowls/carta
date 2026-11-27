@@ -283,7 +283,7 @@ const bagels: MenuGroup = {
     { name: "Pavo & Aguacate", price: "9,90 €", description: "Pavo, aguacate, tomate y aceite de oliva virgen extra." },
     { name: "Pollo pesto", price: "9,50 €", description: "Pollo al grill, tomate, noodles de calabacín y pesto casero." },
     { name: "Pulled Pork", price: "10,90 €", description: "Pulled pork, coleslaw y bastones de boniato al horno." },
-    { name: "Atún Spicy", price: "12,50 €", description: "Atún spicy, aderezo de chipotle, tomate y mix de lechugas y aguacate." },
+    { name: "Atún Spicy", price: "11,50 €", description: "Atún spicy, aderezo de chipotle, tomate y mix de lechugas y aguacate." },
   ],
   note:
     "Paso 3: Añade extras: Huevo poché (+3,90 €), aguacate (+3,90 €), jamón de pavo (+3,50 €), salmón (+4,50 €) y queso (+3,50 €).",
