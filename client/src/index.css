@@ -119,16 +119,16 @@ h1 em { font-style: italic; }
 .hero-visual::after { background: linear-gradient(180deg, rgba(17,17,17,0) 54%, rgba(17,17,17,0.56) 100%); content: ""; inset: 0; position: absolute; }
 
 .category-nav { backdrop-filter: blur(16px); background: rgba(232, 226, 214, 0.96); border-bottom: 1px solid var(--olive); border-top: 1px solid var(--olive); box-shadow: 0 8px 18px rgba(55, 63, 47, 0.08); position: sticky; top: 72px; z-index: 25; }
-.category-rail { -ms-overflow-style: none; align-items: center; display: flex; gap: 0; margin: 0 auto; max-width: 1260px; overflow-x: auto; padding: 10px 20px; scrollbar-width: none; }
+.category-rail { -ms-overflow-style: none; align-items: center; display: flex; gap: 8px; margin: 0 auto; max-width: 1260px; overflow-x: auto; padding: 10px 20px; scroll-padding-inline: 20px; scrollbar-width: none; }
 .category-rail::-webkit-scrollbar { display: none; }
-.index-title { border-right: 1px solid rgba(74, 90, 58, 0.45); color: var(--deep-olive); flex: 0 0 auto; font-size: 10px; font-weight: 900; letter-spacing: 0.18em; margin-right: 9px; padding: 0 12px 0 0; text-transform: uppercase; }
-.category-pill { align-items: center; background: transparent; border: 0; border-radius: 2px; color: var(--deep-olive); cursor: pointer; display: inline-flex; flex: 0 0 auto; font-size: 11px; font-weight: 800; gap: 6px; letter-spacing: 0.08em; min-height: 44px; padding: 0 13px; text-transform: uppercase; transition: background 160ms ease-out, color 160ms ease-out, transform 160ms ease-out; }
-.category-pill::before { color: var(--sage); content: attr(data-index); font-family: "DM Serif Display", Georgia, serif; font-size: 16px; letter-spacing: 0; }
+.index-title { border-right: 1px solid rgba(74, 90, 58, 0.45); color: var(--deep-olive); flex: 0 0 auto; font-size: 10px; font-weight: 900; letter-spacing: 0.18em; margin-right: 4px; padding: 0 12px 0 0; text-transform: uppercase; }
+.category-pill { align-items: center; background: rgba(255, 255, 255, 0.42); border: 1px solid rgba(74, 90, 58, 0.22); border-radius: 999px; color: var(--deep-olive); cursor: pointer; display: inline-flex; flex: 0 0 auto; font-size: 11px; font-weight: 800; gap: 6px; letter-spacing: 0.08em; min-height: 40px; padding: 0 16px 0 14px; text-transform: uppercase; transition: background 200ms ease-out, border-color 200ms ease-out, color 200ms ease-out, box-shadow 200ms ease-out, transform 160ms ease-out; }
+.category-pill::before { color: var(--sage); content: attr(data-index); font-family: "DM Serif Display", Georgia, serif; font-size: 15px; letter-spacing: 0; }
 .category-pill:active { transform: scale(0.97); }
-.category-pill.is-active { background: var(--deep-olive); color: var(--travertine); }
+.category-pill.is-active { background: var(--deep-olive); border-color: var(--deep-olive); box-shadow: 0 6px 14px rgba(55, 63, 47, 0.18); color: var(--travertine); }
 .category-pill.is-active::before { color: var(--travertine); }
 @media (hover: hover) and (pointer: fine) {
-  .category-pill:not(.is-active):hover { background: rgba(74, 90, 58, 0.1); }
+  .category-pill:not(.is-active):hover { background: rgba(255, 255, 255, 0.75); border-color: rgba(74, 90, 58, 0.45); }
 }
 
 .menu-shell { margin: 0 auto; max-width: 1260px; padding: 24px 20px 0; }
@@ -151,7 +151,8 @@ h1 em { font-style: italic; }
 .item-line h3 { color: var(--deep-olive); font-size: 16px; font-weight: 800; letter-spacing: -0.026em; line-height: 1.3; margin: 0; }
 .item-price { color: var(--charcoal); flex: 0 0 auto; font-feature-settings: "tnum" 1; font-size: 16px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; }
 .menu-item p { color: var(--ink-soft); font-size: 15px; font-weight: 500; line-height: 1.52; margin: 5px 0 0; }
-.section-note { border-bottom: 1px solid var(--line); border-top: 1px solid var(--olive); color: var(--ink-soft); font-size: 15px; line-height: 1.5; margin: 18px 0 0; padding: 14px 0; }
+.section-note { border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: 15px; line-height: 1.5; margin: 0; padding: 14px 0; }
+.panes-chapter .section-copy > .menu-list + .menu-list { margin-top: 44px; }
 .menu-list--compact .section-heading h2 { font-size: clamp(1.75rem, 7.5vw, 2.65rem); }
 .menu-list--compact .menu-item { padding: 10px 0; }
 .menu-list--compact .menu-item p { font-size: 13px; }
@@ -160,8 +161,8 @@ h1 em { font-style: italic; }
 .menu-list--subtle .section-heading h2 { font-family: "Manrope", Arial, sans-serif; font-size: 15px; font-weight: 800; letter-spacing: 0.04em; line-height: 1.25; text-transform: none; }
 .section-heading--chapter { margin-bottom: 26px; }
 .sweet-groups { max-width: 680px; }
-.sweet-groups .subsection-divider { margin: 30px 0; }
-.custom-salad-block { border-bottom: 1px solid var(--olive); border-top: 1px solid var(--olive); margin-top: 34px; padding: 26px 0; }
+.sweet-groups .subsection-divider { background: none; height: 0; margin: 44px 0 0; }
+.custom-salad-block { margin-top: 44px; padding: 0; }
 .subsection-divider { background: var(--olive); height: 1px; margin: 38px 0; opacity: 0.48; }
 
 .product-photo { margin: 0; position: relative; z-index: 1; }
@@ -185,7 +186,7 @@ h1 em { font-style: italic; }
 .menu-section--protein { display: block; }
 .menu-section--protein .section-copy { max-width: 920px; }
 .protein-chapter .product-photo { position: static; }
-.drink-photos { border-bottom: 1px solid var(--line); border-top: 1px solid var(--line); display: grid; gap: 14px; grid-template-columns: 1fr; margin: 30px 0 34px; padding: 20px 0; }
+.drink-photos { display: grid; gap: 14px; grid-template-columns: 1fr; margin: 30px 0 34px; padding: 0; }
 .drink-photos .product-photo { min-width: 0; position: static; }
 .drink-photos .photo-frame { height: auto; }
 .drink-photos .product-photo figcaption { font-size: 16px; margin-top: 8px; }
@@ -274,7 +275,7 @@ h1 em { font-style: italic; }
 @media (min-width: 1400px) {
   .category-rail { justify-content: space-between; max-width: none; padding-left: 30px; padding-right: 30px; }
   .index-title { margin-right: 4px; padding-right: 9px; }
-  .category-pill { font-size: 10px; gap: 4px; letter-spacing: 0.06em; padding-left: 8px; padding-right: 8px; }
+  .category-pill { font-size: 10px; gap: 4px; letter-spacing: 0.06em; padding-left: 11px; padding-right: 12px; }
   .category-pill::before { font-size: 14px; }
 }
 

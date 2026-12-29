@@ -694,7 +694,6 @@ export default function Home() {
             <div className="panes-chapter">
               <div className="section-copy">
                 <MenuList group={bagels} translate={translate} />
-                <div className="subsection-divider" />
                 <MenuList group={newYorkBagels} translate={translate} compact />
               </div>
               <PhotoCarousel label="Bagels y paninos" translate={translate} carouselPhotos={text.carouselPhotos} carouselView={text.carouselView} slides={[
