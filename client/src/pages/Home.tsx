@@ -36,6 +36,7 @@ const assets = {
   eggToast: asset("tosta-huevos.jpeg"),
   brunchToast: asset("brunch-tosta.jpeg"),
   brunchBagel: asset("brunch-bagel.jpeg"),
+  brunchPanino: asset("brunch-panino.jpeg"),
   acai: asset("acai.jpeg"),
   juices: asset("juices.jpeg"),
   smoothies: asset("smoothies.jpeg"),
@@ -81,6 +82,7 @@ const englishTranslations: Record<string, string> = {
   "Tosta de Aguacate & Huevo Poché": "Avocado & Poached Egg Toast",
   "Brunch con tosta": "Toast Brunch",
   "Brunch con bagel": "Bagel Brunch",
+  "Brunch con panino": "Panini Brunch",
   "BOWL AVOCADO": "AVOCADO BOWL",
   "Café PLENO": "PLENO Coffee",
   "Bowls fríos": "Cold Bowls",
@@ -514,7 +516,7 @@ function PhotoCarousel({ slides, label, translate, carouselPhotos, carouselView 
         <img src={slide.src} alt={translate(slide.label) ?? slide.label} loading="lazy" />
       </div>
       <figcaption>{translate(slide.label)}</figcaption>
-      <div className="carousel-nav" role="tablist" aria-label={`${carouselPhotos} ${translate(label)}`}>
+      {slides.length > 1 && <div className="carousel-nav" role="tablist" aria-label={`${carouselPhotos} ${translate(label)}`}>
         {slides.map((item, index) => (
           <button
             key={item.src}
@@ -526,7 +528,7 @@ function PhotoCarousel({ slides, label, translate, carouselPhotos, carouselView 
             onClick={() => setActiveSlide(index)}
           />
         ))}
-      </div>
+      </div>}
     </figure>
   );
 }
@@ -733,6 +735,7 @@ export default function Home() {
               <PhotoCarousel label="Brunch PLENO" translate={translate} carouselPhotos={text.carouselPhotos} carouselView={text.carouselView} slides={[
                 { src: assets.brunchToast, label: "Brunch con tosta" },
                 { src: assets.brunchBagel, label: "Brunch con bagel" },
+                { src: assets.brunchPanino, label: "Brunch con panino" },
               ]} />
             </div>
           </div>
@@ -793,9 +796,8 @@ export default function Home() {
             <MenuList group={beers} translate={translate} compact subtleHeading />
             <MenuList group={wines} translate={translate} compact subtleHeading />
           </div>
-          <PhotoCarousel label="Café y Matcha" translate={translate} carouselPhotos={text.carouselPhotos} carouselView={text.carouselView} slides={[
+          <PhotoCarousel label="Café PLENO" translate={translate} carouselPhotos={text.carouselPhotos} carouselView={text.carouselView} slides={[
             { src: assets.coffee, label: "Café PLENO" },
-            { src: assets.matcha, label: "Matcha" },
           ]} />
         </section>
       </div>
