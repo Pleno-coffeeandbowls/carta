@@ -158,7 +158,7 @@ const englishTranslations: Record<string, string> = {
   "Elige 2 bases, 1 proteína y 2 ingredientes.": "Choose 2 bases, 1 protein and 2 ingredients.",
   "Elige 2 bases, 1 proteína y 3 ingredientes.": "Choose 2 bases, 1 protein and 3 ingredients.",
   "SÚPER WRAP: Convierte toda tu ensalada en un Súper Wrap envuelta en una tortilla y con un toque al grill por +1,90 €. Extras Premium: Aguacate (+3,90 €), Extra Proteína (+3,90 €), Extra de ingrediente (+2,00 €).": "SUPER WRAP: Turn your whole salad into a Super Wrap in a tortilla, finished on the grill, for +€1.90. Premium extras: avocado (+€3.90), extra protein (+€3.90), extra ingredient (+€2.00).",
-  "Tofu marinado en soja y miel mostaza, arroz blanco, boniato al horno, pico de gallo, rúcula, aguacate y salsa de soja con naranja.": "Tofu marinated in soy and honey mustard, white rice, oven-baked sweet potato, pico de gallo, rocket, avocado and orange soy sauce.",
+  "Tofu marinado, arroz blanco, boniato al horno, pico de gallo, rúcula, aguacate y salsa de soja con naranja.": "Marinated tofu, white rice, oven-baked sweet potato, pico de gallo, rocket, avocado and orange soy sauce.",
   "Lomo de salmón al grill, arroz blanco, boniato al horno, pico de gallo, aguacate, rúcula y salsa cítrica.": "Grilled salmon fillet, white rice, oven-baked sweet potato, pico de gallo, avocado, rocket and citrus sauce.",
   "Pulled pork, arroz blanco, frijoles negros, plátano maduro, pico de gallo, aguacate, tortilla crujiente y salsa BBQ.": "Pulled pork, white rice, black beans, ripe plantain, pico de gallo, avocado, crispy tortilla and BBQ sauce.",
   "Pechuga de pollo marinada con naranja, quinoa, boniato al horno, pico de gallo, aguacate y salsa pesto de cilantro.": "Orange-marinated chicken breast, quinoa, oven-baked sweet potato, pico de gallo, avocado and coriander pesto sauce.",
@@ -188,7 +188,7 @@ const marketBowls: MenuGroup = {
       name: "Vegan Bowl",
       price: "15,90 €",
       description:
-        "Tofu marinado en soja y miel mostaza, arroz blanco, boniato al horno, pico de gallo, rúcula, aguacate y salsa de soja con naranja.",
+        "Tofu marinado, arroz blanco, boniato al horno, pico de gallo, rúcula, aguacate y salsa de soja con naranja.",
     },
     {
       name: "Salmon Bowl",
