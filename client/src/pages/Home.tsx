@@ -161,7 +161,7 @@ const englishTranslations: Record<string, string> = {
   "Queso crema y tomate.": "Cream cheese and tomato.",
   "Queso crema, alcaparras y doble ración de salmón.": "Cream cheese, capers and a double portion of salmon.",
   "Tosta de aguacate con dos huevos poché o tosta de tomate y jamón serrano. Incluye: café o infusión; zumo de naranja o zumo mix del día; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.": "Avocado toast with two poached eggs or tomato & Serrano ham toast. Includes: coffee or herbal tea; orange juice or mixed juice of the day; homemade cake or pain au chocolat; plain yogurt with granola and honey.",
-  "¿Prefieres nuestro bagel de salmón o nuestra tosta de salmón y queso crema? Por +3,50 € más puedes elegir este principal en Bagel Brunch y Tosta Brunch.": "Prefer our salmon bagel or salmon & cream cheese toast? For an extra €3.50, choose it as your main in the Bagel Brunch or Toast Brunch.",
+  "Salmón o Atún Spicy: +2,00 € en Bagel Brunch y Panino Brunch. Tosta de salmón y queso crema: +3,50 € en Tosta Brunch. El Pulled Pork no entra en los brunch.": "Salmon or Spicy Tuna: +€2.00 in the Bagel Brunch and Panini Brunch. Salmon & cream cheese toast: +€3.50 in the Toast Brunch. Pulled Pork is not available in the brunches.",
   "Pollo cúrcuma, aguacate, tomates cherry, col lombarda, cebolla morada, nachos, espinaca y pesto de cilantro.": "Turmeric chicken, avocado, cherry tomatoes, red cabbage, red onion, nachos, spinach and coriander pesto.",
   "Lentejas, garbanzos, boniato y brócoli al horno, aguacate, col lombarda, almendras tostadas, remolacha, espinacas, kale y salsa cítrica.": "Lentils, chickpeas, oven-baked sweet potato and broccoli, avocado, red cabbage, toasted almonds, beetroot, spinach, kale and citrus sauce.",
   "Pollo a la naranja, noodles de calabacín, semillas de calabaza, tomates cherry, cilantro, queso feta, crotones, rúcula, mix de lechuga, aceite de albahaca y salsa de yogurt.": "Orange chicken, courgette noodles, pumpkin seeds, cherry tomatoes, coriander, feta cheese, croutons, rocket, mixed leaves, basil oil and yogurt sauce.",
@@ -340,7 +340,7 @@ const brunch: MenuGroup = {
     },
   ],
   note:
-    "¿Prefieres nuestro bagel de salmón o nuestra tosta de salmón y queso crema? Por +3,50 € más puedes elegir este principal en Bagel Brunch y Tosta Brunch.",
+    "Salmón o Atún Spicy: +2,00 € en Bagel Brunch y Panino Brunch. Tosta de salmón y queso crema: +3,50 € en Tosta Brunch. El Pulled Pork no entra en los brunch.",
 };
 
 const acai: MenuGroup = {
