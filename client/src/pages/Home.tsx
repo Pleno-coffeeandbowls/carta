@@ -154,12 +154,12 @@ const englishTranslations: Record<string, string> = {
   "Pulled pork, coleslaw y bastones de boniato al horno.": "Pulled pork, coleslaw and oven-baked sweet potato fries.",
   "Atún spicy, aderezo de chipotle, tomate y mix de lechugas y aguacate.": "Spicy tuna, chipotle dressing, tomato, mixed leaves and avocado.",
   "Añade extras: huevo poché o duro (+2,40 €), aguacate (+3,20 €), jamón de pavo (+2,90 €), salmón (+3,90 €) y queso crema (+1,90 €).": "Add extras: poached or hard-boiled egg (+€2.40), avocado (+€3.20), turkey ham (+€2.90), salmon (+€3.90) and cream cheese (+€1.90).",
-  "Bagel de pavo y aguacate o panino de pollo. Incluye: zumo de naranja o zumo mix del día; café o infusión; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.": "Turkey & avocado bagel or chicken panini. Includes: orange juice or mixed juice of the day; coffee or herbal tea; homemade cake or pain au chocolat; plain yogurt with granola and honey.",
   "Panino Brunch": "Panini Brunch",
+  "Panino de pavo y aguacate, pollo miel mostaza o pollo pesto. Incluye: zumo de naranja o zumo mix del día; café o infusión; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.": "Turkey & avocado, honey mustard chicken or pesto chicken panini. Includes: orange juice or mixed juice of the day; coffee or herbal tea; homemade cake or pain au chocolat; plain yogurt with granola and honey.",
+  "Bagel de pavo y aguacate, pollo miel mostaza o pollo pesto. Incluye: zumo de naranja o zumo mix del día; café o infusión; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.": "Turkey & avocado, honey mustard chicken or pesto chicken bagel. Includes: orange juice or mixed juice of the day; coffee or herbal tea; homemade cake or pain au chocolat; plain yogurt with granola and honey.",
   "Tosta Brunch": "Toast Brunch",
   "Queso crema y tomate.": "Cream cheese and tomato.",
-  "Queso crema y doble ración de salmón.": "Cream cheese and a double portion of salmon.",
-  "Elige cualquiera de nuestros paninos. Incluye: zumo de naranja o zumo mix del día; café o infusión; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.": "Choose any of our paninis. Includes: orange juice or mixed juice of the day; coffee or herbal tea; homemade cake or pain au chocolat; plain yogurt with granola and honey.",
+  "Queso crema, alcaparras y doble ración de salmón.": "Cream cheese, capers and a double portion of salmon.",
   "Tosta de aguacate con dos huevos poché o tosta de tomate y jamón serrano. Incluye: café o infusión; zumo de naranja o zumo mix del día; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.": "Avocado toast with two poached eggs or tomato & Serrano ham toast. Includes: coffee or herbal tea; orange juice or mixed juice of the day; homemade cake or pain au chocolat; plain yogurt with granola and honey.",
   "¿Prefieres nuestro bagel de salmón o nuestra tosta de salmón y queso crema? Por +3,50 € más puedes elegir este principal en Bagel Brunch y Tosta Brunch.": "Prefer our salmon bagel or salmon & cream cheese toast? For an extra €3.50, choose it as your main in the Bagel Brunch or Toast Brunch.",
   "Pollo cúrcuma, aguacate, tomates cherry, col lombarda, cebolla morada, nachos, espinaca y pesto de cilantro.": "Turmeric chicken, avocado, cherry tomatoes, red cabbage, red onion, nachos, spinach and coriander pesto.",
@@ -302,7 +302,7 @@ const newYorkBagels: MenuGroup = {
   title: "New York Bagels",
   items: [
     { name: "New York Cream Tomato", price: "8,60 €", description: "Queso crema y tomate." },
-    { name: "New York Salmon Cream Cheese", price: "14,40 €", description: "Queso crema y doble ración de salmón." },
+    { name: "Salmon Cream Cheese", price: "14,40 €", description: "Queso crema, alcaparras y doble ración de salmón." },
   ],
 };
 
@@ -324,7 +324,7 @@ const brunch: MenuGroup = {
       name: "Bagel Brunch",
       price: "23,00 €",
       description:
-        "Bagel de pavo y aguacate o panino de pollo. Incluye: zumo de naranja o zumo mix del día; café o infusión; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.",
+        "Bagel de pavo y aguacate, pollo miel mostaza o pollo pesto. Incluye: zumo de naranja o zumo mix del día; café o infusión; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.",
     },
     {
       name: "Tosta Brunch",
@@ -336,7 +336,7 @@ const brunch: MenuGroup = {
       name: "Panino Brunch",
       price: "23,00 €",
       description:
-        "Elige cualquiera de nuestros paninos. Incluye: zumo de naranja o zumo mix del día; café o infusión; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.",
+        "Panino de pavo y aguacate, pollo miel mostaza o pollo pesto. Incluye: zumo de naranja o zumo mix del día; café o infusión; bizcocho casero o napolitana de chocolate; yogur natural con granola y miel.",
     },
   ],
   note:
